@@ -5,4 +5,5 @@ The purpose of this project is to design and implement a database management sys
 Kenneth Dearman - kd00250@my.westga.edu\
 Addison Hanner - ahanner2@my.westga.edu\
 Azizah Blair - ablair6@my.westga.edu\
-Jareth Batty - jbatty1@my.westga.edu
+Jareth Batty - jbatty1@my.westga.edu\
+link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiXTOxa5PZdnU8j5EZ/view?usp=sharing 
