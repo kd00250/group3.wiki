@@ -8,7 +8,7 @@ Azizah Blair - ablair6@my.westga.edu\
 Jareth Batty - jbatty1@my.westga.edu\
 link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiXTOxa5PZdnU8j5EZ/view?usp=sharing \
 
-##Sprint 2 Times
+## Sprint 2 Times
 Kenneth - Login (model functionality): Estimated: 4 hrs, Actual: 2.5 hrs\
 Kenneth - Login (controller functionality): Estimated: 1 hrs, Actual: 0.5 hrs\
 Kenneth - Login (View functionality and session passing): Estimated: 2 hrs, Actual: 1 hrs\
