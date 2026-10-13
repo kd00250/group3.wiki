@@ -21,8 +21,8 @@ Kenneth - add/view/update nurse (view functionality): Estimated: 4 hrs, Actual: 
 Kenneth - add/view/update nurse (add validations for all fields and having to add username and password fields): Estimated: 2 hrs, Actual: 5 hrs\
 Kenneth - add/view/update nurse (refactored and fixed validation errors mentioned in a pr change request): Estimated: 1 hrs, Actual: 3 hrs\
 
-Azizah - Register Patient (Add a register patient method to Patient Controller) : Estimated:0.5hrs , Actual:0.5hrs
-Azizah - Register Patient (Add the add patient method to PatientDal class) : Estimated:1.5hrs , Actual:1hrs
-Azizah - Register Patient (Add register patient button to landing page and add click functionality to open a patient registration form page) : Estimated:2.5hrs , Actual:3.5hrs
-Azizah - Register Patient (Add PatientRegistrationForm and register page UI) : Estimated:2hrs , Actual:3hrs
-Azizah - Register Patient (Add Input validation and State dropdown for register page) : Estimated:0.5hrs , Actual:1hrs
+Azizah - Register Patient (Add a register patient method to Patient Controller) : Estimated:0.5hrs , Actual:0.5hrs\
+Azizah - Register Patient (Add the add patient method to PatientDal class) : Estimated:1.5hrs , Actual:1hrs\
+Azizah - Register Patient (Add register patient button to landing page and add click functionality to open a patient registration form page) : Estimated:2.5hrs , Actual:3.5hrs\
+Azizah - Register Patient (Add PatientRegistrationForm and register page UI) : Estimated:2hrs , Actual:3hrs\
+Azizah - Register Patient (Add Input validation and State dropdown for register page) : Estimated:0.5hrs , Actual:1hrs\
