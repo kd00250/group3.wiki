@@ -31,5 +31,17 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Edit Patient | Fix empty throws and phone format | 1 | 0.5 | Jareth |
 | Edit Patient | Fix optional conditions and DOB update | 1.5 | 2.5 | Jareth |
 | Edit Patient | Fix loosen inputs and zip formatting | 0.5 | 0.5 | Jareth |
+| All stories (DB concern) | Add some data into the db for testing purposes | 1 | 0.75 | Addison |
+| Search for patient by criteria | Add the Patient model class | 0.5 | 0.5 | Addison |
+| Search for patient by criteria | Add the PatientDal and DataHelper classes | 2 | 1.5 | Addison |
+| Search for patient by criteria | Add the initial PatientController with methods for this related user story | 1.5 | 0.75 | Addison |
+| Search for patient by criteria | Add PatientSearchForm and design the search page UI in the designer | 0.5 | 0.5 | Addison |
+| Search for patient by criteria | Implement the code behind file for the PatientSearchForm | 2 | 2.5 | Addison |
+| Search for patient by criteria | Make the search page reactive | 0.5 | 0.25 | Addison |
+| Create an appointment | Add test data (doctors, specialties, and appointments) to the DB and test data file as well as a unique constraint for double booking | 1 | 0.75 | Addison |
+| Create an appointment | Add the Doctor and Appointment model classes | 0.5 | 0.25 | Addison |
+| Create an appointment | Add the Doctor and Appointment Dal classes | 1.5 | 1.25 | Addison |
+| Create an appointment | Implement the AppointmentController class | 2 | 1 | Addison |
+| Create an appointment | Add and implement the Appointment booking form and code behind | 3 | 2.5 | Addison |
 
 
