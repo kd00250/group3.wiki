@@ -1,5 +1,5 @@
 # Project Purpose
-The purpose of this project is to design and implement a database management system for a healthcare clinic that has the ability to track the full lifecycle of a patient visit. It will have the ability to track and manage system users, patients, appointments, visits, and lab tests.
+The purpose of this project is to design and implement a database management system for a healthcare clinic that has the ability to track the full lifecycle of a patient visit. It will have the ability to track and manage system users, patients, appointments, visits, and lab tests. This is done using WinForms in C#.
 
 ## Members
 Kenneth Dearman - kd00250@my.westga.edu\
