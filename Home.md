@@ -11,7 +11,17 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 ## Sprint 2 Times
 | User Story | Task | Estimated Time (hours) | Actual Time (hours) | Assigned To |
 |:---:|:---:|:---:|:---:|:---:|
-| Login | model functionality | 4 | 2.5 | Kenneth|
+| All stories (DB concern) | initial db tables | 2 | 1.5 | Kenneth |
+| Login | model functionality | 4 | 2.5 | Kenneth |
+| Login | controller functionality | 1 | 0.5 | Kenneth |
+| Login | view functionality and session passing | 2 | 1 | Kenneth |
+| Logout | view functionality | 1 | 0.5 | Kenneth |
+| Login | fix case sensitivity bug | 1 | 0.5 | Kenneth |
+| add/view/update nurse | added model functionality | 3 | 2 | Kenneth |
+| add/view/update nurse | added controller functionality | 2 | 1 | Kenneth |
+| add/view/update nurse | view functionality | 4 | 3 | Kenneth |
+| add/view/update nurse | add validations for all fields and having to add username and password fields | 2 | 5 | Kenneth |
+| add/view/update nurse | refactored and fixed validation errors mentioned in a pr change request | 1 | 3 | Kenneth |
 
 Kenneth - Login (model functionality): Estimated: 4 hrs, Actual: 2.5 hrs\
 Kenneth - Login (controller functionality): Estimated: 1 hrs, Actual: 0.5 hrs\
