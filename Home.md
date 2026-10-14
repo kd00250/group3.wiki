@@ -30,3 +30,8 @@ Azizah - Register Patient (Add the add patient method to PatientDal class) : Est
 Azizah - Register Patient (Add register patient button to landing page and add click functionality to open a patient registration form page) : Estimated:2.5hrs , Actual:3.5hrs\
 Azizah - Register Patient (Add PatientRegistrationForm and register page UI) : Estimated:2hrs , Actual:3hrs\
 Azizah - Register Patient (Add Input validation and State dropdown for register page) : Estimated:0.5hrs , Actual:1hrs\
+
+Jareth - Edit Patient (Create initial functional page): Estimated: 3 hrs, Actual: 3hrs hrs/
+Jareth - Edit Patient (Fix empty throws and phone format): Estimated: 1 hrs, Actual: 0.5 hrs/
+Jareth - Edit Patient (Fix optional conditions and DOB update): Estimated: 1.5 hrs: Actual 2.5 hrs/
+Jareth - Edit Patient (Fix loosen inputs and zip formatting): Estimated: 0.5 hrs: Actual 0.5 hrs/
