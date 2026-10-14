@@ -10,7 +10,7 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 
 ## Sprint 2 Times
 | User Story | Task | Estimated Time (hours) | Actual Time (hours) | Assigned To |
-| --- | --- | --- | --- | --- |
+|:---:|:---:|:---:|:---:|:---:|
 | Login | model functionality | 4 | 2.5 | Kenneth|
 
 Kenneth - Login (model functionality): Estimated: 4 hrs, Actual: 2.5 hrs\
