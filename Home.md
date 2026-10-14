@@ -34,4 +34,4 @@ Azizah - Register Patient (Add Input validation and State dropdown for register 
 Jareth - Edit Patient (Create initial functional page): Estimated: 3 hrs, Actual: 3hrs hrs\
 Jareth - Edit Patient (Fix empty throws and phone format): Estimated: 1 hrs, Actual: 0.5 hrs\
 Jareth - Edit Patient (Fix optional conditions and DOB update): Estimated: 1.5 hrs: Actual 2.5 hrs\
-Jareth - Edit Patient (Fix loosen inputs and zip formatting): Estimated: 0.5 hrs: Actual 0.5 hrs\
+Jareth - Edit Patient (Fix loosen inputs and zip formatting): Estimated: 0.5 hrs: Actual 0.5 hrs
