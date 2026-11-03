@@ -58,3 +58,9 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Enter final diagnosis | Implement the view functionality for entering a final diagnosis | 2 | 2 | Kenneth |
 | Edit Patient | Fix error display for edit patient | 1 | 1 | Jareth |
 | Order lab tests | Implement the structure for ordering lab tests | 3 | 4.5 | Jareth |
+| Search for patient to show his/her appointment information | Add and test the test data for appointments | 0.5 | 0.5 | Addison |
+| Search for patient to show his/her appointment information | Implement Appointment DAL, model, and controller for retrieving upcoming and past appointments | 1 | 1.5 | Addison |
+| Search for patient to show his/her appointment information | Implement and connect the view layer for viewing past and upcoming appointments | 1.5 | 2 | Addison |
+| Edit appointment if time has not passed | Update DAL to exclude the current editing appointment from booked times | 0.75 | 0.5 | Addison |
+| Edit appointment if time has not passed | Implement controller logic for sharing validation and updating appointment | 2 | 1.5 | Addison |
+| Edit appointment if time has not passed | Implement and connect the view layer including making a mode enum to determine the permissions between edit/view/create appointment | 2 | 2.5 | Addison |
