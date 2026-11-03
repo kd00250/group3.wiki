@@ -64,3 +64,13 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Edit appointment if time has not passed | Update DAL to exclude the current editing appointment from booked times | 0.75 | 0.5 | Addison |
 | Edit appointment if time has not passed | Implement controller logic for sharing validation and updating appointment | 2 | 1.5 | Addison |
 | Edit appointment if time has not passed | Implement and connect the view layer including making a mode enum to determine the permissions between edit/view/create appointment | 2 | 2.5 | Addison |
+| Search patients and view patients' visit information | Create the Visit model and the query for a patient's visits, with a controller method to fetch them | 3 | 3 | Azizah |
+| Search patients and view patients' visit information | Build the View/Edit Visits form | 4 | 2.5 | Azizah |
+| Search patients and view patients' visit information | Wire the View Visits button on Patient Actions to open the list | 0.5 | 0.5 | Azizah |
+| Search patients and view patients' visit information | Show the visit details and recording nurse on the Visit Information page | 3 | 2 | Azizah |
+| Search patients and view patients' visit information | Make the page read-only when a visit is finalized | 1 | 1 | Azizah |
+| Enter routine checkup | Build the checkup form with vitals and symptoms fields, each labeled with its unit | 2 | 1.5 | Azizah |
+| Enter routine checkup | Restrict typing: digits and one decimal point in decimal fields, digits only in whole-number fields | 1 | 1 | Azizah |
+| Enter routine checkup | Validate live: a per-field error label, a TextChanged listener, all fields required, and Save enabled only when every field is valid | 4 | 2.5 | Azizah |
+| Enter routine checkup | Validate on save: positive values, size limits, diastolic below systolic, symptoms required | 2 | 1.5 | Azizah |
+| Enter routine checkup | Save the checkup to the visit table, recording the logged-in nurse and check time and skipping finalized visits | 4 | 3 | Azizah |
