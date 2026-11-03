@@ -6,7 +6,7 @@ Kenneth Dearman - kd00250@my.westga.edu\
 Addison Hanner - ahanner2@my.westga.edu\
 Azizah Blair - ablair6@my.westga.edu\
 Jareth Batty - jbatty1@my.westga.edu\
-link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiXTOxa5PZdnU8j5EZ/view?usp=sharing \
+link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiXTOxa5PZdnU8j5EZ/view?usp=sharing 
 
 ## Sprint 2 Times
 | User Story | Task | Estimated Time (hours) | Actual Time (hours) | Assigned To |
@@ -42,6 +42,19 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Create an appointment | Add the Doctor and Appointment model classes | 0.5 | 0.25 | Addison |
 | Create an appointment | Add the Doctor and Appointment Dal classes | 1.5 | 1.25 | Addison |
 | Create an appointment | Implement the AppointmentController class | 2 | 1 | Addison |
-| Create an appointment | Add and implement the Appointment booking form and code behind | 3 | 2.5 | Addison |
+| Create an appointment | Add and implement the Appointment booking form and code behind | 3 | 2.5 | Addison |\
 
 
+## Sprint 3 Times
+| User Story | Task | Estimated Time (hours) | Actual Time (hours) | Assigned To |
+|:---:|:---:|:---:|:---:|:---:|
+| Register and edit patient | Add error labels to optional fields in register and edit patient | 1 | 2 | Kenneth |
+| Start a visit | Implement model functionality for a new visit to be started off of an existing appointment | 1 | 2 | Kenneth |
+| Start a visit | Implement controller functionality to add a new visit in the database based off of an existing appointment | 1 | 1.5 | Kenneth |
+| Start a visit | Create and hookup the controls on the start visit form | 1 | 0.5 | Kenneth |
+| Fixing position | Center all pages | 1 | 0.5 | Kenneth |
+| Enter final diagnosis | Implement model functionality for entering final diagnosis | 1 | 1 | Kenneth |
+| Enter final diagnosis | Implement controller functionality to enter a final diagnosis | 1 | 1 | Kenneth |
+| Enter final diagnosis | Implement the view functionality for entering a final diagnosis | 2 | 2 | Kenneth |
+| Edit Patient | Fix error display for edit patient | 1 | 1 | Jareth |
+| Order lab tests | Implement the structure for ordering lab tests | 3 | 4.5 | Jareth |
