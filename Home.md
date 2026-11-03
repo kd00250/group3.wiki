@@ -71,6 +71,6 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Search patients and view patients' visit information | Make the page read-only when a visit is finalized | 1 | 1 | Azizah |
 | Enter routine checkup | Build the checkup form with vitals and symptoms fields, each labeled with its unit | 2 | 1.5 | Azizah |
 | Enter routine checkup | Restrict typing: digits and one decimal point in decimal fields, digits only in whole-number fields | 1 | 1 | Azizah |
-| Enter routine checkup | Validate live: a per-field error label, a TextChanged listener, all fields required, and Save enabled only when every field is valid | 4 | 2.5 | Azizah |
-| Enter routine checkup | Validate on save: positive values, size limits, diastolic below systolic, symptoms required | 2 | 1.5 | Azizah |
-| Enter routine checkup | Save the checkup to the visit table, recording the logged-in nurse and check time and skipping finalized visits | 4 | 3 | Azizah |
+| Enter routine checkup | Validate live: a per-field error label, a TextChanged listener, all fields required, and Save enabled only when every field is valid | 3 | 2 | Azizah |
+| Enter routine checkup | Validate on save: positive values, size limits, diastolic below systolic, symptoms required | 2 | 1 | Azizah |
+| Enter routine checkup | Save the checkup to the visit table, recording the logged-in nurse and check time and skipping finalized visits | 3 | 2 | Azizah |
