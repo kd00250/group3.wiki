@@ -75,3 +75,7 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Enter routine checkup | Validate live: a per-field error label, a TextChanged listener, all fields required, and Save enabled only when every field is valid | 3 | 2 | Azizah |
 | Enter routine checkup | Validate on save: positive values, size limits, diastolic below systolic, symptoms required | 2 | 1 | Azizah |
 | Enter routine checkup | Save the checkup to the visit table, recording the logged-in nurse and check time and skipping finalized visits | 3 | 2 | Azizah |
+
+## Sprint 4 Times
+| User Story | Task | Estimated Time (hours) | Actual Time (hours) | Assigned To |
+|:---:|:---:|:---:|:---:|:---:|
