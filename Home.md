@@ -83,3 +83,5 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Edit/View Test | Add string based test and fixed selection issues | 1 | 1.5 | Jareth |
 | Procedure | Add procedure and fix issues in prior implementation | 1 | 2.5 | Jareth |
 | Debugging | Final system checks for bugs | 0.5 | 0.5 | Jareth |
+| Procedure | Added stored procedure for finding/searching for a patient | 1.5 | 1 | Azizah |
+| Issues | Resolved 3 assigned issues in program | 0.5 | 0.5 | Azizah |
