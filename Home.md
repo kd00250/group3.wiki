@@ -79,3 +79,7 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 ## Sprint 4 Times
 | User Story | Task | Estimated Time (hours) | Actual Time (hours) | Assigned To |
 |:---:|:---:|:---:|:---:|:---:|
+| Edit/View Test | Finish the edit/view test functionality | 3 | 3 | Jareth |
+| Edit/View Test | Add string based test and fixed selection issues | 1 | 1.5 | Jareth |
+| Procedure | Add procedure and fix issues in prior implementation | 1 | 2.5 | Jareth |
+| Debugging | Final system checks for bugs | 0.5 | 0.5 | Jareth |
