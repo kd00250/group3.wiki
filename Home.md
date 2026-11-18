@@ -89,3 +89,8 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Hashing passwords | Implemented functionality for storing hashed passwords | 2 | 2 | Kenneth |
 | config file | Implemented functionality for a configuration file | 2 | 1 | Kenneth |
 | Procedure | Implemented functionality for the create visit stored procedure | 2 | 1 | Kenneth |
+| Procedure/Test Statistics | Implemented functionality for the get most performed tests procedure| 2 | 2 | Addison |
+| Test Statistics | Implemented the model and Dal classes for test statistics| 1 | 1.5 | Addison |
+| Test Statistics | Implemented the controller class for test statistics| 1 | .5 | Addison |
+| Test Statistics | Implemented the form class for test statistics| 2 | 1.5 | Addison |
+| Issues | Resolved 2 assigned issues in program | 2 | 2.5 | Addison |
