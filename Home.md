@@ -85,3 +85,7 @@ link to our data base design: https://drive.google.com/file/d/1wJjfnvCcAxxlR6qiX
 | Debugging | Final system checks for bugs | 0.5 | 0.5 | Jareth |
 | Procedure | Added stored procedure for finding/searching for a patient | 1.5 | 1 | Azizah |
 | Issues | Resolved 3 assigned issues in program | 0.5 | 0.5 | Azizah |
+| Issues | Resolved 2 assigned issues in program | 0.5 | 0.5 | Kenneth |
+| Hashing passwords | Implemented functionality for storing hashed passwords | 2 | 2 | Kenneth |
+| config file | Implemented functionality for a configuration file | 2 | 1 | Kenneth |
+| Procedure | Implemented functionality for the create visit stored procedure | 2 | 1 | Kenneth |
